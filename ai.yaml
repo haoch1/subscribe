@@ -120,6 +120,7 @@ payload:
   - DOMAIN-SUFFIX,envatousercontent.com
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,gateway.ai.cloudflare.com
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.google
@@ -185,6 +186,7 @@ payload:
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openart.ai
   - DOMAIN-SUFFIX,openclaw.ai
@@ -210,6 +212,7 @@ payload:
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,syntx.ai
+  - DOMAIN-SUFFIX,tabbit.ai
   - DOMAIN-SUFFIX,talkai.info
   - DOMAIN-SUFFIX,tapnow.ai
   - DOMAIN-SUFFIX,themeforest.net
@@ -217,6 +220,7 @@ payload:
   - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-SUFFIX,typesafe.ai
+  - DOMAIN-SUFFIX,undetectable.ai
   - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com
