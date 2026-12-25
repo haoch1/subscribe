@@ -1,0 +1,61 @@
+# Clash 本地规则集，使用 behavior: classical。
+# 放入配置目录下的 rules 文件夹，在主配置中按以下示例合并。
+# rule-providers:
+#   claude:
+#     type: file
+#     behavior: classical
+#     path: ./rules/Claude.yaml
+# rules:
+#   - RULE-SET,claude,AI
+# 请确认主配置中已有 AI 策略组，并将上述规则放在通用规则和 MATCH 之前。
+# 第三方服务和 IP 网段可能匹配其他应用的流量。
+payload:
+  # Claude / Anthropic 相关域名
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN-SUFFIX,claude.app
+  - DOMAIN-SUFFIX,clau.de
+  - DOMAIN-SUFFIX,claude.dev
+  - DOMAIN-SUFFIX,claude.site
+  - DOMAIN-SUFFIX,claude.new
+  - DOMAIN-SUFFIX,claudeacademy.com
+  - DOMAIN-SUFFIX,claudepages.dev
+  - DOMAIN-SUFFIX,claudestudio.com
+  - DOMAIN-SUFFIX,chatbotclaude.com
+  - DOMAIN-SUFFIX,ant.dev
+  - DOMAIN-SUFFIX,antspace.dev
+  - DOMAIN-SUFFIX,anthropic.team
+  - DOMAIN-SUFFIX,claudemcpcontent.com
+  - DOMAIN-SUFFIX,claudemcpclient.com
+  - DOMAIN,anthropic.auth0.com
+  - DOMAIN,anthropic-com.ghost.io
+  - DOMAIN,anthropic.com.cdn.cloudflare.net
+  - DOMAIN,servd-anthropic-website.b-cdn.net
+
+  # 第三方客服、支付、监控与反欺诈
+  - DOMAIN-SUFFIX,intercom.io
+  - DOMAIN-SUFFIX,intercomcdn.com
+  - DOMAIN-SUFFIX,intercomassets.com
+  - DOMAIN-SUFFIX,intercom-messenger.com
+  - DOMAIN-SUFFIX,us5.datadoghq.com
+  - DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
+  - DOMAIN,r.stripe.com
+  - DOMAIN-SUFFIX,us.sentry.io
+  - DOMAIN-SUFFIX,siftscience.com
+  - DOMAIN,fcmtoken.googleapis.com
+
+  # 人机验证、身份验证与统计
+  - DOMAIN-SUFFIX,hcaptcha.com
+  - DOMAIN,challenges.cloudflare.com
+  - DOMAIN-SUFFIX,withpersona.com
+  - DOMAIN-SUFFIX,yoti.com
+  - DOMAIN-SUFFIX,statsigapi.net
+  - DOMAIN-SUFFIX,usefathom.com
+
+  # IPv4 网段
+  - IP-CIDR,34.8.0.0/16,no-resolve
+  - IP-CIDR,160.79.104.0/21,no-resolve
+  - IP-CIDR,153.61.208.0/20,no-resolve
+  - IP-CIDR,153.61.224.0/22,no-resolve
